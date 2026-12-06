@@ -7,6 +7,14 @@
   />
 </p>
 
+<!-- Visitor counter -->
+<p align="center">
+  Welcome, the
+  <a href="https://github.com/ztzpro"><img src="https://count.getloli.com/get/@ztzpro?theme=rule34" alt="访客计数器" /></a>
+  th visitor!
+</p>
+
+
 <!-- Profile statistics -->
 <p align="center">
   <img
@@ -14,11 +22,12 @@
     alt="GitHub Stats"
     width="48%"
   />
-  <img
-    src="https://streak-stats.demolab.com/?user=ztzpro&amp;theme=merko&amp;date_format=M%20j%5B%2C%20Y%5D&amp;timezone=Asia%2FHong_Kong"
-    alt="ztzpro 的连续贡献统计"
-    width="48%"
-  />
+  <a href="https://ghfind.com/u/ztzpro?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/ztzpro?theme=dark&amp;lang=zh" />
+      <img src="https://ghfind.com/api/card/mini/ztzpro?theme=light&amp;lang=zh" alt="GitHub Roast 评分卡" width="48%" />
+    </picture>
+  </a>
 </p>
 <!-- 首次生成：Actions → Generate Contribution Snake → Run workflow。 -->
 <p align="center">
@@ -38,4 +47,6 @@
     />
   </picture>
 </p>
-
+<p align="center">
+	<a href="https://ghfind.com/u/ztzpro?ref=badge"><img src="https://ghfind.com/api/card/ztzpro?theme=light&variant=contrib" alt="GitHub Roast" width="800" /></a>
+</p>
